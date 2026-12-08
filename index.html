@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Concept Buddy AI</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main>
+
+        <h1>✨ Concept Buddy AI</h1>
+
+        <p>
+            Learn Anything, Easily!
+            <br>
+            Enter a difficult topic and let AI explain it simply.
+        </p>
+
+        <label for="topic">Enter Your Topic</label>
+
+        <input
+            type="text"
+            id="topic"
+            placeholder="Example: Artificial Intelligence"
+        >
+
+        <label for="language">Choose Your Language</label>
+
+        <select id="language">
+            <option value="English">English</option>
+            <option value="Hindi">Hindi</option>
+            <option value="Hinglish">Hinglish</option>
+            <option value="Marathi">Marathi</option>
+            <option value="Gujarati">Gujarati</option>
+            <option value="Bengali">Bengali</option>
+            <option value="Tamil">Tamil</option>
+            <option value="Telugu">Telugu</option>
+            <option value="Kannada">Kannada</option>
+            <option value="Malayalam">Malayalam</option>
+            <option value="Punjabi">Punjabi</option>
+            <option value="Urdu">Urdu</option>
+            <option value="French">French</option>
+            <option value="Spanish">Spanish</option>
+            <option value="German">German</option>
+            <option value="Japanese">Japanese</option>
+        </select>
+
+        <button id="explainBtn" onclick="explainConcept()">
+            Explain Concept ✨
+        </button>
+
+        <div id="result">
+            Your explanation will appear here...
+        </div>
+<!-- EXPLAIN IT 3 WAYS -->
+
+<section class="three-ways">
+
+    <h2>✨ Explain It 3 Ways</h2>
+
+    <p>Choose how you want to understand the topic.</p>
+
+    <button onclick="explainThreeWays('story')">
+        📖 Story Mode
+    </button>
+
+    <button onclick="explainThreeWays('example')">
+        🌍 Real-Life Example
+    </button>
+
+    <button onclick="explainThreeWays('diagram')">
+        🧠 Diagram Mode
+    </button>
+
+    <div id="threeWaysResult">
+        Your learning mode result will appear here...
+    </div>
+
+</section>
+        <button id="quizBtn" onclick="generateQuiz()">
+            Generate Quiz 📝
+        </button>
+
+
+
+        <div id="quizResult">
+            Your quiz will appear here...
+        </div>
+
+<!-- IMAGE TO EXPLANATION -->
+<section class="image-learning">
+
+    <h2>📸 Image to Explanation</h2>
+    <p>Upload your study image and understand it with AI.</p>
+
+    <input
+        type="file"
+        id="imageInput"
+        accept="image/png, image/jpeg, image/webp"
+    >
+
+    <select id="imageLanguage">
+        <option value="English">English</option>
+        <option value="Hindi">Hindi</option>
+        <option value="Hinglish">Hinglish</option>
+    </select>
+
+    <button onclick="explainImage()">
+        Explain My Image ✨
+    </button>
+
+    <div id="imageResult">
+        Your explanation will appear here...
+    </div>
+
+</section>
+
+        <div id="backendStatus">
+            Checking Backend Connection...
+        </div>
+
+    </main>
+
+    <footer>
+        Made with ❤️ using Gemini AI
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

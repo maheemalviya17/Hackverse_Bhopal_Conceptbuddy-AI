@@ -1,0 +1,232 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+    padding: 45px 18px;
+    color: #25264b;
+    background:
+        radial-gradient(circle at 10% 10%, #b7a8ff 0%, transparent 35%),
+        radial-gradient(circle at 90% 80%, #9be8e0 0%, transparent 35%),
+        linear-gradient(135deg, #eef0ff, #f8f4ff, #e8fbfa);
+}
+
+/* MAIN CARD */
+
+main {
+    max-width: 780px;
+    margin: 25px auto;
+    padding: 45px;
+    border: 1px solid rgba(255,255,255,0.8);
+    border-radius: 28px;
+    background: rgba(255,255,255,0.82);
+    backdrop-filter: blur(18px);
+    box-shadow: 0 25px 70px rgba(66, 55, 130, 0.15);
+    animation: appear 0.8s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* HEADING */
+
+h1 {
+    text-align: center;
+    font-size: 40px;
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    background: linear-gradient(90deg, #6254db, #a04ed0, #149d9a);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    margin-bottom: 14px;
+}
+
+p {
+    text-align: center;
+    color: #73758f;
+    line-height: 1.8;
+    margin-bottom: 32px;
+}
+
+/* LABELS */
+
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: 700;
+    color: #454568;
+    margin: 22px 0 10px;
+}
+
+/* INPUT AND DROPDOWN */
+
+input, select {
+    width: 100%;
+    padding: 16px 18px;
+    border: 2px solid #e8e7f5;
+    border-radius: 14px;
+    background: #fafaff;
+    font-size: 15px;
+    color: #333454;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus, select:focus {
+    border-color: #8071ec;
+    background: white;
+    box-shadow: 0 0 0 5px rgba(128,113,236,0.12);
+}
+
+/* BUTTONS */
+
+button {
+    width: 100%;
+    padding: 17px;
+    border: none;
+    border-radius: 14px;
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#explainBtn {
+    background: linear-gradient(100deg, #6558e8, #9860e9);
+    box-shadow: 0 9px 22px rgba(101,88,232,0.25);
+}
+
+#quizBtn {
+    background: linear-gradient(100deg, #079b91, #32b6a8);
+    box-shadow: 0 9px 22px rgba(7,155,145,0.2);
+}
+
+button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 13px 28px rgba(70,65,150,0.25);
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* RESULT CARDS */
+
+#result, #quizResult {
+    min-height: 75px;
+    padding: 23px;
+    margin-top: 22px;
+    border-radius: 17px;
+    line-height: 1.9;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    color: #42435f;
+    background: linear-gradient(135deg, #f5f3ff, #ffffff);
+    border: 1px solid #e6e1ff;
+    box-shadow: 0 6px 20px rgba(70,60,130,0.05);
+}
+
+#quizResult {
+    background: linear-gradient(135deg, #effdfa, #ffffff);
+    border-color: #d2f1e9;
+}
+
+/* BACKEND STATUS */
+
+#backendStatus {
+    margin-top: 25px;
+    padding: 13px;
+    text-align: center;
+    border-radius: 12px;
+    background: #f3f5ff;
+    color: #555a80;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    color: #696b8b;
+    font-size: 13px;
+    margin-top: 30px;
+    letter-spacing: 0.4px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    main {
+        padding: 28px 20px;
+        border-radius: 22px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+}
+
+/* AI Explanation Result */
+#result,
+#threeWaysResult,
+#quizResult {
+    background: #ffffff;
+    color: #263248;
+    padding: 22px;
+    margin-top: 20px;
+    border-radius: 14px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.06);
+
+    font-size: 16px;
+    line-height: 1.8;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    text-align: left;
+    min-height: 60px;
+}
+
+/* Three Ways Buttons */
+.three-ways button {
+    background: #6750e8;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin: 8px 5px;
+    border-radius: 9px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.three-ways button:hover {
+    background: #4935bd;
+    transform: translateY(-2px);
+}
